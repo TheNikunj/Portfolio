@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikunj Kumar - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <canvas id="particle-canvas"></canvas>
+        <div class="loading-text">
+            <h1 id="name-animation">
+                <span class="title-line1">Welcome! </span>
+                <span class="title-line main-name">Glad to have you here.</span>
+            </h1>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>NK</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" style="display: none;">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <canvas id="hero-canvas"></canvas>
+            </div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="title-line">Hello, I'm</span>
+                            <span class="title-line main-name">Nikunj Kumar</span>
+                        </h1>
+                        <p class="hero-subtitle">3rd Year CSE Student | Web Developer | Tech Enthusiast</p>
+                        <p class="hero-description">Passionate about creating innovative digital solutions and building the future through code.</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary">View Projects</button>
+                            <button class="btn btn-secondary">Download CV</button>
+                        </div>
+                    </div>
+                    <div class="hero-3d">
+                        <div class="desk-setup">
+                            <div class="desk"></div>
+                            <div class="chair"></div>
+                            <div class="monitor"></div>
+                            <div class="keyboard"></div>
+                            <div class="character"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-images">
+                        <div class="image-stack">
+                            <div class="about-image image-1"></div>
+                            <div class="about-image image-2"></div>
+                            <div class="about-image image-3"></div>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <h3>Crafting Digital Experiences</h3>
+                        <p>As a 3rd year Computer Science Engineering student, I am passionate about leveraging technology to solve real-world problems. My journey in programming began with curiosity and has evolved into a deep commitment to creating innovative digital solutions.</p>
+                        <p>I specialize in full-stack web development, with experience in modern frameworks and technologies. My projects range from educational platforms to e-commerce solutions, each reflecting my dedication to clean code and user-centric design.</p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number">50+</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">3</span>
+                                <span class="stat-label">Years Learning</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Technologies</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      <!-- Skills & Technologies Section (Devicon SVGs) -->
+<section id="skills" class="skills" aria-labelledby="skills-title">
+  <div class="container">
+    <h2 class="section-title" id="skills-title">Skills &amp; Technologies</h2>
+
+    <div class="skills-grid" role="list">
+
+        <!-- C++ -->
+      <article class="skill-card" role="listitem" style="--i:4">
+        <figure class="skill-icon" title="C++" aria-label="C++">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
+            alt="C++ logo"
+            width="64" height="64" loading="lazy" decoding="async"
+          />
+        </figure>
+        <h3>C++</h3>
+        <div class="skill-bar" aria-label="C++ proficiency">
+          <div class="skill-progress" data-progress="70" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"></div>
+        </div>
+      </article>
+
+      <!-- HTML5 -->
+      <article class="skill-card" role="listitem" style="--i:0">
+        <figure class="skill-icon" title="HTML5" aria-label="HTML5">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+            alt="HTML5 logo"
+            width="64" height="64" loading="lazy" decoding="async"
+          />
+        </figure>
+        <h3>HTML5</h3>
+        <div class="skill-bar" aria-label="HTML5 proficiency">
+          <div class="skill-progress" data-progress="90" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"></div>
+        </div>
+      </article>
+
+      <!-- CSS3 -->
+      <article class="skill-card" role="listitem" style="--i:1">
+        <figure class="skill-icon" title="CSS3" aria-label="CSS3">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+            alt="CSS3 logo"
+            width="64" height="64" loading="lazy" decoding="async"
+          />
+        </figure>
+        <h3>CSS3</h3>
+        <div class="skill-bar" aria-label="CSS3 proficiency">
+          <div class="skill-progress" data-progress="85" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"></div>
+        </div>
+      </article>
+
+      <!-- JavaScript -->
+      <article class="skill-card" role="listitem" style="--i:2">
+        <figure class="skill-icon" title="JavaScript" aria-label="JavaScript">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+            alt="JavaScript logo"
+            width="64" height="64" loading="lazy" decoding="async"
+          />
+        </figure>
+        <h3>JavaScript</h3>
+        <div class="skill-bar" aria-label="JavaScript proficiency">
+          <div class="skill-progress" data-progress="80" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"></div>
+        </div>
+      </article>
+
+      <!-- Python -->
+      <article class="skill-card" role="listitem" style="--i:3">
+        <figure class="skill-icon" title="Python" aria-label="Python">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+            alt="Python logo"
+            width="64" height="64" loading="lazy" decoding="async"
+          />
+        </figure>
+        <h3>Python</h3>
+        <div class="skill-bar" aria-label="Python proficiency">
+          <div class="skill-progress" data-progress="75" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"></div>
+        </div>
+      </article>
+
+      
+
+      <!-- Java -->
+      <article class="skill-card" role="listitem" style="--i:5">
+        <figure class="skill-icon" title="Java" aria-label="Java">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+            alt="Java logo"
+            width="64" height="64" loading="lazy" decoding="async"
+          />
+        </figure>
+        <h3>Java</h3>
+        <div class="skill-bar" aria-label="Java proficiency">
+          <div class="skill-progress" data-progress="65" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+    <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            
+            <!-- Project 1 -->
+            <div class="project-card" style="--i:0;">
+                <div class="project-image">
+                    <div class="project-preview"></div>
+                </div>
+                <div class="project-content">
+                    <h3>EduShare Hub</h3>
+                    <p>A comprehensive educational platform connecting students and educators through interactive learning modules and real-time collaboration tools.</p>
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Live</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card" style="--i:1;">
+                <div class="project-image">
+                    <div class="project-preview"></div>
+                </div>
+                <div class="project-content">
+                    <h3>E-Commerce Platform</h3>
+                    <p>A full-featured online shopping platform with user authentication, product management, and secure payment integration.</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>Python</span>
+                        <span>CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Live</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card" style="--i:2;">
+                <div class="project-image">
+                    <div class="project-preview"></div>
+                </div>
+                <div class="project-content">
+                    <h3>Swiggy Clone</h3>
+                    <p>A responsive food delivery application clone with modern UI/UX design and interactive features for seamless user experience.</p>
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Live</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ✅ New Project 4 -->
+            <div class="project-card" style="--i:3;">
+                <div class="project-image">
+                    <div class="project-preview"></div>
+                </div>
+                <div class="project-content">
+                    <h3>Portfolio Website</h3>
+                    <p>A personal portfolio website built with modern UI/UX principles, featuring animations, interactive design, and responsive layout.</p>
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Live</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What People Say</h2>
+                <div class="testimonials-slider">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-content">
+                            <p>"Nikunj's dedication to learning and problem-solving is exceptional. His projects demonstrate strong technical skills and innovative thinking."</p>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <h4>Dr. Rajesh Kumar</h4>
+                                    <span>Head of Department, CSE</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Working with Nikunj on various projects has been amazing. His coding skills and collaborative approach make him an excellent team member."</p>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <h4>Priya Sharma</h4>
+                                    <span>Fellow Student & Project Partner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Nikunj's hackathon performances and project implementations show his ability to work under pressure and deliver quality solutions."</p>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <h4>Prof. Anita Singh</h4>
+                                    <span>Programming Instructor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Get In Touch</h3>
+                        <p>I'm always interested in new opportunities and collaborations. Feel free to reach out!</p>
+                        <div class="contact-links">
+                            <a href="mailto:nikunj@example.com" class="contact-link">
+                                <span class="contact-icon">✉</span>
+                                <span>nikunj@example.com</span>
+                            </a>
+                            <a href="https://linkedin.com/in/nikunjkumar" class="contact-link">
+                                <span class="contact-icon">💼</span>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/nikunjkumar" class="contact-link">
+                                <span class="contact-icon">🔗</span>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required>
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Nikunj Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
